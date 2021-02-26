@@ -23,7 +23,6 @@
     - [文章排序 (置顶)](#文章排序-置顶)
     - [代码高亮](#代码高亮)
 - [进阶玩法](#进阶玩法)
-    - [图标](#图标)
     - [Tag 插件](#tag-插件)
     - [Mermaid 流程图](#mermaid-流程图)
     - [自定义](#自定义)
@@ -118,20 +117,6 @@ index:
     slogan: Write the miracle in your heart. # Slogan
 ```
 
-### 社交媒体
-
-主题可在博主的名称与 Slogan 下方展示 社交媒体。
-
-其中，每个社交媒体的 `link` 与 `name` 是必须的，如果没有这两个值，将不会展示。
-
-您还可以配置 `icon` 的值，可参考 [FontAwesome 官网](https://fontawesome.com/icons?d=gallery)。
-
-```yaml
-index:
-    social:
-        - { name: "GitHub", icon: "fab fa-github" , link: "https://github.com/hifun-team" }
-        - { name: "Gitee"  , link: "https://gitee.com/hifun-team" }
-```
 
 ### 自定义字体
 
@@ -300,11 +285,6 @@ post:
 
 ## 进阶玩法
 
-### 图标
-
-主题内置 FontAwesome 图标，你可以直接使用 HTML 引入。
-
-所有的图标列表请参考 [FontAwesome 官网](https://fontawesome.com/icons?d=gallery)。
 
 ### Tag 插件
 
@@ -356,7 +336,6 @@ Hello!
 <div class="collapse">
 <div class="header">
 <span class="title">Title</span>
-<span class="icon fas fa-chevron-down"></span>
 </div>
 <div class="content">
 content...
@@ -454,9 +433,3 @@ custom:
         - '/path/to/your/file/1.css'
         - '/path/to/your/file/2.css'
 ```
-
----
-
-<div class="create-pr">
-<p style="float: left;"><a href="https://github.com/hifun-team/hexo-theme-miracle/edit/master/docs/zh-cn.md">📝 帮助我们完善文档</a>
-</div>
