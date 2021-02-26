@@ -25,7 +25,6 @@
     - [Article Sort (Top)](#article-sort-top)
     - [Code highlighting](#code-highlighting)
 - [Advanced](#advanced)
-    - [icon](#icon)
     - [Tag plugin](#tag-plugin)
     - [Mermaid flow chart](#mermaid-flow-chart)
     - [Custom](#custom)
@@ -121,20 +120,7 @@ index:
     slogan: Write the miracle in your heart. # Slogan
 ```
 
-### social media
 
-Topics can be displayed under the blogger’s name and Slogan on social media.
-
-Among them, the `link` and `name` of each social media are required. If these two values ​​are not present, they will not be displayed.
-
-You can also configure the value of `icon`, refer to [FontAwesome official website](https://fontawesome.com/icons?d=gallery).
-
-```yaml
-index:
-    social:
-        - { name: "GitHub", icon: "fab fa-github", link: "https://github.com/hifun-team" }
-        - { name: "Gitee", link: "https://gitee.com/hifun-team" }
-```
 
 ### Custom font
 
@@ -298,11 +284,6 @@ post:
 
 ## Advanced
 
-### icon
-
-The theme has built-in FontAwesome icons, you can directly use HTML to import them.
-
-Please refer to [FontAwesome official website](https://fontawesome.com/icons?d=gallery) for the list of all icons.
 
 ### Tag plugin
 
