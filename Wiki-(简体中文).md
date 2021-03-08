@@ -330,19 +330,6 @@ Hello!
 {% endcard %}
 ```
 
-也可以使用 HTML：
-
-```html
-<div class="collapse">
-<div class="header">
-<span class="title">Title</span>
-</div>
-<div class="content">
-content...
-</div>
-</div>
-```
-
 > 使用时 `{% card %}` 和 `{% endcard %}` 需单独一行，否则会出现问题。
 
 > 当您点击任意一个卡片时，所有的卡片都会被展开。
