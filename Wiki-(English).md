@@ -328,19 +328,7 @@ You can use text or **Markdown** here
 {% endcard %}
 ```
 
-You can also use HTML:
 
-```html
-<div class="collapse">
-<div class="header">
-<span class="title">Title</span>
-<span class="icon fas fa-chevron-down"></span>
-</div>
-<div class="content">
-content...
-</div>
-</div>
-```
 
 > When using, `{% note %}` and `{% endnote %}` must be on a separate line, otherwise problems will occur.
 
