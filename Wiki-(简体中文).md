@@ -1,4 +1,5 @@
 
+> 请注意！本文档不再更新，请参阅 [最新的文档](https://www.notion.so/Miracle-49659de5b1764e908c7496418f06277e)
 
 `Hexo Theme Miracle` 是一款简洁的单栏 [Hexo](https://hexo.io) 主题。
 
